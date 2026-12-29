@@ -1,72 +1,72 @@
 {
   "slug": "quiz-05",
-  "title": "龍騰英語高一上學期第八課字彙練習，(Set 05)",
-  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 05)",
+  "title": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 05)",
+  "heading": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 05)",
   "subtitle": "英語字彙填充題練習",
   "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
   "questions": [
     {
       "id": 1,
-      "clue": "a________s",
-      "answer": "awareness",
-      "sentenceBefore": "Consumer education programs help raise public ",
-      "sentenceAfter": " of how advertising influences daily buying habits.",
-      "hint": "名詞「意識、認知」，raise awareness of... 意為「提高對……的意識」。",
-      "translation": "消費者教育課程有助提升大眾對廣告如何影響日常消費習慣的意識。"
+      "clue": "l________e",
+      "answer": "lighthouse",
+      "sentenceBefore": "The bright beam from the ",
+      "sentenceAfter": " warned sailors away from the dangerous rocks.",
+      "hint": "名詞「燈塔」，the bright beam from the lighthouse 意為「來自燈塔的明亮光束」。",
+      "translation": "燈塔發出的明亮光束警告水手遠離危險的礁石。"
     },
     {
       "id": 2,
-      "clue": "e_e l___l",
-      "answer": "eye level",
-      "sentenceBefore": "Supermarkets usually place the most expensive brands at ",
-      "sentenceAfter": " so shoppers notice them first.",
-      "hint": "名詞片語「視線高度、與眼睛齊平的位置」，常搭配介系詞 at（at eye level）。",
-      "translation": "超市通常把最貴的品牌放在視線高度，讓顧客最先注意到。"
+      "clue": "l___y",
+      "answer": "lobby",
+      "sentenceBefore": "Please wait for me in the hotel ",
+      "sentenceAfter": " while I check out at the front desk.",
+      "hint": "名詞「大廳」，hotel lobby 意為「飯店大廳」。",
+      "translation": "我在櫃台辦理退房時，請在飯店大廳等我。"
     },
     {
       "id": 3,
-      "clue": "a________m",
-      "answer": "aim",
-      "sentenceBefore": "The main ",
-      "sentenceAfter": " of placing snacks near the checkout counter is to encourage last-minute additions to the basket.",
-      "hint": "名詞「目的、目標」，受定冠詞 The 與形容詞 main 修飾。",
-      "translation": "把零食放在結帳櫃檯旁的主要目的，是鼓勵顧客在最後一刻順手加購。"
+      "clue": "l____e",
+      "answer": "locate",
+      "sentenceBefore": "Rescue teams used thermal cameras to ",
+      "sentenceAfter": " the missing hikers in the thick fog.",
+      "hint": "及物動詞「找出……的位置、定位」，to 後接原形動詞。",
+      "translation": "搜救隊利用熱像儀在濃霧中找出失蹤登山客的位置。"
     },
     {
       "id": 4,
-      "clue": "t__e a_______e o_f",
-      "answer": "take advantage of",
-      "sentenceBefore": "Smart shoppers ",
-      "sentenceAfter": " seasonal discounts to stock up on household supplies they regularly use.",
-      "hint": "片語「利用、善用」，主詞為複數名詞 shoppers，用原形。",
-      "translation": "精明的消費者會利用季節折扣，囤積平日常用的家庭用品。"
+      "clue": "l______n",
+      "answer": "location",
+      "sentenceBefore": "The café's central ",
+      "sentenceAfter": " near the MRT station attracts hundreds of commuters daily.",
+      "hint": "名詞「位置、地點」，central location 意為「中心位置」。",
+      "translation": "這家咖啡廳位於捷運站附近的中心位置，每天吸引數百名通勤族。"
     },
     {
       "id": 5,
-      "clue": "s________y",
-      "answer": "strategy",
-      "sentenceBefore": "Placing daily essentials like milk and eggs at the very back of the store is a common marketing ",
+      "clue": "m__l",
+      "answer": "mall",
+      "sentenceBefore": "On rainy weekends, teenagers often hang out at the shopping ",
       "sentenceAfter": ".",
-      "hint": "名詞「策略、計謀」，marketing strategy 意為「行銷策略」。",
-      "translation": "把牛奶、雞蛋等日用品放在賣場最深處，是常見的行銷策略。"
+      "hint": "名詞「購物中心、商場」，shopping mall 意為「購物中心」。",
+      "translation": "在下雨的週末，青少年常去購物中心逛街消磨時間。"
     },
     {
       "id": 6,
-      "clue": "d________y",
-      "answer": "display",
-      "sentenceBefore": "Bookstores often ",
-      "sentenceAfter": " bestselling novels on tables right inside the front door to catch readers' attention.",
-      "hint": "及物動詞「陳列、展示」，主詞為複數名詞 Bookstores，用原形動詞。",
-      "translation": "書店常在正門內的桌上陳列暢銷小說，以吸引讀者目光。"
+      "clue": "m_______e",
+      "answer": "meanwhile",
+      "sentenceBefore": "She prepared the salad in the kitchen; ",
+      "sentenceAfter": ", her brother set the dining table.",
+      "hint": "副詞「同時、在此期間」，用來連接兩個同時發生的動作。",
+      "translation": "她在廚房準備沙拉；與此同時，她弟弟正在擺設餐桌。"
     },
     {
       "id": 7,
-      "clue": "s________y",
-      "answer": "similarly",
-      "sentenceBefore": "Department stores play relaxing background music to slow shoppers down; ",
-      "sentenceAfter": ", online shops use personalized recommendations to keep users browsing longer.",
-      "hint": "副詞「同樣地、類似地」，置於分號後修飾整個子句，連接前後兩個類似的行銷做法。",
-      "translation": "百貨公司播放舒緩音樂放慢顧客腳步；同樣地，網店也用個人化推薦讓使用者逛更久。"
+      "clue": "m__l",
+      "answer": "mill",
+      "sentenceBefore": "The old water ",
+      "sentenceAfter": " by the river used to grind wheat into flour for the village.",
+      "hint": "名詞「磨坊、工廠」，water mill 意為「水力磨坊」。",
+      "translation": "河邊那座古老的水力磨坊過去曾為村莊將小麥磨成麵粉。"
     }
   ]
 }

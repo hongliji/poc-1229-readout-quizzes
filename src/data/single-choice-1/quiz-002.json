@@ -2,12 +2,12 @@
   "meta": {
     "lang": "zh-Hant",
     "setLabel": "Set 02",
-    "pageTitle": "龍騰英語高一上學期第八課字彙 (Set 02) — 單選題互動練習（共 21 題）",
-    "title": "龍騰英語高一上學期第八課字彙 (Set 02) — 單選題互動練習（共 21 題）",
+    "pageTitle": "英文字彙字識+, Level 3&4, 4-2字彙 (Set 02) — 單選題互動練習（共 21 題）",
+    "title": "英文字彙字識+, Level 3&4, 4-2字彙 (Set 02) — 單選題互動練習（共 21 題）",
     "subtitle": "點擊選項即可即時對答案與計分；作答前可點選「💡 提示」查看詞性與字義線索。",
     "footer": "多作答、多練習，讓課文用到的英語單字加深印象。",
-    "category": "龍騰英語高一上學期第八課字彙",
-    "description": "龍騰英語高一上學期第八課字彙，單選題互動練習 (Set 02，第 1–21 題)，附詞性字義提示與詳解。"
+    "category": "英文字彙字識+, Level 3&4, 4-2字彙",
+    "description": "英文字彙字識+, Level 3&4, 4-2字彙，單選題互動練習 (Set 02，第 22–42 題)，附詞性字義提示與詳解。"
   },
   "ui": {
     "backToHome": "← 返回測驗總覽",
@@ -45,318 +45,318 @@
   "questions": [
     {
       "id": 1,
-      "target": "advantage",
-      "sentence": "Online retailers have the ______ of operating twenty-four hours a day without needing physical shelf space.",
+      "target": "generation",
+      "sentence": "Each ______ faces its own unique economic and environmental challenges.",
       "options": [
-        "advantage",
-        "awareness",
-        "similarity",
-        "impulse"
+        "generation",
+        "lobby",
+        "kingdom",
+        "location"
       ],
       "answerIndex": 0,
-      "hint": "名詞「優勢、好處」，have the advantage of + V-ing 意為「擁有……的優勢」。",
-      "explanation": "網路零售商擁有全天二十四小時營業且不需要實體貨架空間的「優勢（advantage）」。",
-      "translation": "網路零售商擁有全天二十四小時營業且不需實體貨架空間的優勢。"
+      "hint": "名詞「世代」，Each 後接單數名詞。",
+      "explanation": "正解為「generation」（名詞「世代」，Each 後接單數名詞。）。整句翻譯：每個世代都面臨著各自獨特的經濟與環境挑戰。",
+      "translation": "每個世代都面臨著各自獨特的經濟與環境挑戰。"
     },
     {
       "id": 2,
-      "target": "eventually",
-      "sentence": "Even if you enter the store planning to buy only one item, you may ______ walk out with a full basket.",
+      "target": "lighthouse",
+      "sentence": "The bright beam from the ______ warned sailors away from the dangerous rocks.",
       "options": [
-        "similarly",
-        "invitingly",
-        "eventually",
-        "clever"
+        "landmark",
+        "lighthouse",
+        "lifetime",
+        "hometown"
       ],
-      "answerIndex": 2,
-      "hint": "副詞「最終、終於」，修飾動詞片語 walk out。",
-      "explanation": "即使走進店裡時只打算買一件商品，你「最終（eventually）」仍可能提著滿滿一籃走出來。",
-      "translation": "就算進店時只打算買一件東西，你最後仍可能提著滿滿一籃走出來。"
+      "answerIndex": 1,
+      "hint": "名詞「燈塔」，the bright beam from the lighthouse 意為「來自燈塔的明亮光束」。",
+      "explanation": "正解為「lighthouse」（名詞「燈塔」，the bright beam from the lighthouse 意為「來自燈塔的明亮光束」。）。整句翻譯：燈塔發出的明亮光束警告水手遠離危險的礁石。",
+      "translation": "燈塔發出的明亮光束警告水手遠離危險的礁石。"
     },
     {
       "id": 3,
-      "target": "eventual",
-      "sentence": "Careful store design guides shoppers along a planned path toward their ______ purchase at the counter.",
+      "target": "nursery",
+      "sentence": "We bought three potted ferns from the local plant ______ to decorate our balcony.",
       "options": [
-        "similar",
-        "visible",
-        "eventual",
-        "profitable"
+        "location",
+        "globe",
+        "harbor",
+        "nursery"
       ],
-      "answerIndex": 2,
-      "hint": "形容詞「最終的、結果的」，修飾後方名詞 purchase。",
-      "explanation": "細心的店面設計會沿著規劃好的路線引導顧客，走向櫃檯完成「最終的（eventual）」購買。",
-      "translation": "細心的店面設計會沿著規劃路線引導顧客，最終在櫃檯完成消費。"
+      "answerIndex": 3,
+      "hint": "名詞「苗圃、托兒所」，plant nursery 意為「植物苗圃、花市」。",
+      "explanation": "正解為「nursery」（名詞「苗圃、托兒所」，plant nursery 意為「植物苗圃、花市」。）。整句翻譯：我們從當地的植物苗圃買了三盆蕨類盆栽來裝飾陽台。",
+      "translation": "我們從當地的植物苗圃買了三盆蕨類盆栽來裝飾陽台。"
     },
     {
       "id": 4,
-      "target": "trap (n.)",
-      "sentence": "Falling into the ______ of buying items just because they are marked '50% off' can quickly drain your wallet.",
+      "target": "nowadays",
+      "sentence": "Most people use mobile payment apps instead of carrying cash ______.",
       "options": [
-        "aim",
-        "offer",
-        "customer",
-        "trap"
+        "recently",
+        "nowadays",
+        "suddenly",
+        "meanwhile"
       ],
-      "answerIndex": 3,
-      "hint": "名詞「陷阱、圈套」，fall into the trap of... 意為「掉入……的陷阱」。",
-      "explanation": "只因為商品標示「五折」就買下，掉入這種「陷阱（trap，名詞）」會很快讓荷包見底。",
-      "translation": "只因標示「五折」就買單，掉入這種陷阱很快就會讓荷包見底。"
+      "answerIndex": 1,
+      "hint": "副詞「現今、如今」，通常用於描述現代的普遍現象。",
+      "explanation": "正解為「nowadays」（副詞「現今、如今」，通常用於描述現代的普遍現象。）。整句翻譯：現今大多數人會使用行動支付應用程式，而不是隨身攜帶現金。",
+      "translation": "現今大多數人會使用行動支付應用程式，而不是隨身攜帶現金。"
     },
     {
       "id": 5,
-      "target": "trap (vt.)",
-      "sentence": "Maze-like store layouts are sometimes designed to ______ shoppers into walking past dozens of promotional shelves before reaching the exit.",
+      "target": "mall",
+      "sentence": "On rainy weekends, teenagers often hang out at the shopping ______.",
       "options": [
-        "trap",
-        "urge",
-        "profit",
-        "purchase"
+        "neighborhood",
+        "kingdom",
+        "hive",
+        "mall"
       ],
-      "answerIndex": 0,
-      "hint": "及物動詞「誘使、困住」，不定詞 to 之後用原形動詞（trap sb. into V-ing）。",
-      "explanation": "迷宮般的賣場動線有時設計來「引導／誘使（trap，及物動詞）」顧客在走到出口前經過數十排促銷貨架。",
-      "translation": "迷宮般的賣場動線有時是為了引導顧客在離開前經過數十排促銷貨架。"
+      "answerIndex": 3,
+      "hint": "名詞「購物中心、商場」，shopping mall 意為「購物中心」。",
+      "explanation": "正解為「mall」（名詞「購物中心、商場」，shopping mall 意為「購物中心」。）。整句翻譯：在下雨的週末，青少年常去購物中心逛街消磨時間。",
+      "translation": "在下雨的週末，青少年常去購物中心逛街消磨時間。"
     },
     {
       "id": 6,
-      "target": "aware",
-      "sentence": "When shoppers are ______ of common retail tricks, they can make calmer and smarter spending decisions.",
+      "target": "inn",
+      "sentence": "The tired travelers stayed overnight at a cozy little ______ near the mountain trail.",
       "options": [
-        "familiar",
-        "aware",
-        "eye-catching",
-        "eventual"
+        "homeland",
+        "inn",
+        "lifetime",
+        "jail"
       ],
       "answerIndex": 1,
-      "hint": "形容詞「察覺到的、意識到的」，常用搭配為 be aware of...。",
-      "explanation": "當顧客「意識到（aware）」常見的零售手法時，就能做出更冷靜、明智的消費決定。",
-      "translation": "當顧客察覺到常見的零售手法時，就能做出更冷靜、明智的消費決定。"
+      "hint": "名詞「小旅館、客棧」，名詞片語 a cozy little inn 意為「一間溫馨的小旅館」。",
+      "explanation": "正解為「inn」（名詞「小旅館、客棧」，名詞片語 a cozy little inn 意為「一間溫馨的小旅館」。）。整句翻譯：疲憊的旅人們在靠近山徑的一間溫馨小旅館過夜。",
+      "translation": "疲憊的旅人們在靠近山徑的一間溫馨小旅館過夜。"
     },
     {
       "id": 7,
-      "target": "awareness",
-      "sentence": "Consumer education programs help raise public ______ of how advertising influences daily buying habits.",
+      "target": "frequent",
+      "sentence": "He is a ______ visitor to the local library because he loves reading history books.",
       "options": [
-        "strategy",
-        "display",
-        "awareness",
-        "beverage"
+        "inner",
+        "frequent",
+        "global",
+        "native"
       ],
-      "answerIndex": 2,
-      "hint": "名詞「意識、認知」，raise awareness of... 意為「提高對……的意識」。",
-      "explanation": "消費者教育課程有助於提升大眾對廣告如何影響日常購物習慣的「意識（awareness）」。",
-      "translation": "消費者教育課程有助提升大眾對廣告如何影響日常消費習慣的意識。"
+      "answerIndex": 1,
+      "hint": "形容詞「頻繁的、常來的」，修飾名詞 visitor。",
+      "explanation": "正解為「frequent」（形容詞「頻繁的、常來的」，修飾名詞 visitor。）。整句翻譯：他是當地圖書館的常客，因為他非常喜歡閱讀歷史書籍。",
+      "translation": "他是當地圖書館的常客，因為他非常喜歡閱讀歷史書籍。"
     },
     {
       "id": 8,
-      "target": "clever",
-      "sentence": "Using warm lighting to make fresh produce look more appealing is a ______ retail technique.",
+      "target": "jail",
+      "sentence": "The thief was sentenced to six months in ______ for stealing bicycles.",
       "options": [
-        "similarly",
-        "invitingly",
-        "eventually",
-        "clever"
+        "gallery",
+        "native",
+        "jail",
+        "mall"
       ],
-      "answerIndex": 3,
-      "hint": "形容詞「巧妙的、聰明的」，修飾後方名詞片語 retail technique。",
-      "explanation": "運用溫暖燈光讓生鮮蔬果看起來更誘人，是一項「巧妙的（clever）」零售手法。",
-      "translation": "用溫暖燈光讓生鮮蔬果看起來更誘人，是一項巧妙的零售技巧。"
+      "answerIndex": 2,
+      "hint": "名詞「監獄」，in jail 意為「在坐牢、在監獄裡」。",
+      "explanation": "正解為「jail」（名詞「監獄」，in jail 意為「在坐牢、在監獄裡」。）。整句翻譯：這名小偷因偷竊腳踏車被判處六個月監禁。",
+      "translation": "這名小偷因偷竊腳踏車被判處六個月監禁。"
     },
     {
       "id": 9,
-      "target": "be likely to",
-      "sentence": "Shoppers who visit a grocery store when they are hungry will ______ buy more high-calorie snacks.",
+      "target": "mill",
+      "sentence": "The old water ______ by the river used to grind wheat into flour for the village.",
       "options": [
-        "be likely to",
-        "line up",
-        "set up",
-        "start off"
+        "fountain",
+        "gallery",
+        "mill",
+        "lifetime"
       ],
-      "answerIndex": 0,
-      "hint": "片語「很可能……」，助動詞 will 之後接原形 be（be likely to + V）。",
-      "explanation": "肚子餓時去逛雜貨店的顧客，「很可能（be likely to）」購買更多高熱量零食。",
-      "translation": "肚子餓時逛雜貨店的顧客，很可能會買更多高熱量零食。"
+      "answerIndex": 2,
+      "hint": "名詞「磨坊、工廠」，water mill 意為「水力磨坊」。",
+      "explanation": "正解為「mill」（名詞「磨坊、工廠」，water mill 意為「水力磨坊」。）。整句翻譯：河邊那座古老的水力磨坊過去曾為村莊將小麥磨成麵粉。",
+      "translation": "河邊那座古老的水力磨坊過去曾為村莊將小麥磨成麵粉。"
     },
     {
       "id": 10,
-      "target": "within (…) reach",
-      "sentence": "Convenience stores place small, inexpensive items ______ of customers standing in the checkout line.",
+      "target": "indoors",
+      "sentence": "It is freezing outside today, so let's stay ______ and watch a movie.",
       "options": [
-        "take advantage of",
-        "within reach",
-        "line up",
-        "start off"
+        "suddenly",
+        "meanwhile",
+        "indoors",
+        "recently"
       ],
-      "answerIndex": 1,
-      "hint": "片語「伸手可及之處、在……範圍內」，常搭配介系詞 of（within reach of...）。",
-      "explanation": "便利商店把體積小、單價低的商品放在結帳排隊顧客「伸手可及之處（within reach）」。",
-      "translation": "便利商店會把小巧平價的商品放在排隊結帳顧客伸手可及之處。"
+      "answerIndex": 2,
+      "hint": "副詞「在室內」，修飾動詞 stay。",
+      "explanation": "正解為「indoors」（副詞「在室內」，修飾動詞 stay。）。整句翻譯：今天外面冷極了，我們待在室內看電影吧。",
+      "translation": "今天外面冷極了，我們待在室內看電影吧。"
     },
     {
       "id": 11,
-      "target": "line up",
-      "sentence": "During lunch hour, office workers ______ in front of the food truck to order sandwiches and iced tea.",
+      "target": "neighborhood",
+      "sentence": "Everyone in this quiet ______ greets each other warmly during morning walks.",
       "options": [
-        "set up",
-        "be likely to",
-        "line up",
-        "take advantage of"
+        "hometown",
+        "laboratory",
+        "inn",
+        "neighborhood"
       ],
-      "answerIndex": 2,
-      "hint": "片語「排隊、成排排列」，主詞為複數名詞 workers，用原形。",
-      "explanation": "午餐時間，上班族在餐車前「排隊（line up）」點三明治與冰茶。",
-      "translation": "午餐時間，上班族在餐車前排隊點三明治與冰茶。"
+      "answerIndex": 3,
+      "hint": "名詞「社區、鄰近地區」，quiet neighborhood 意為「安靜的社區」。",
+      "explanation": "正解為「neighborhood」（名詞「社區、鄰近地區」，quiet neighborhood 意為「安靜的社區」。）。整句翻譯：這個安靜社區裡的每個人，在早晨散步時都會親切地互相打招呼。",
+      "translation": "這個安靜社區裡的每個人，在早晨散步時都會親切地互相打招呼。"
     },
     {
       "id": 12,
-      "target": "take advantage of",
-      "sentence": "Smart shoppers ______ seasonal discounts to stock up on household supplies they regularly use.",
+      "target": "location",
+      "sentence": "The café's central ______ near the MRT station attracts hundreds of commuters daily.",
       "options": [
-        "start off",
-        "within reach",
-        "line up",
-        "take advantage of"
+        "generation",
+        "location",
+        "headquarters",
+        "fountain"
       ],
-      "answerIndex": 3,
-      "hint": "片語「利用、善用」，主詞為複數名詞 shoppers，用原形。",
-      "explanation": "精明的消費者會「利用（take advantage of）」季節折扣，囤積平日常用的家庭用品。",
-      "translation": "精明的消費者會利用季節折扣，囤積平日常用的家庭用品。"
+      "answerIndex": 1,
+      "hint": "名詞「位置、地點」，central location 意為「中心位置」。",
+      "explanation": "正解為「location」（名詞「位置、地點」，central location 意為「中心位置」。）。整句翻譯：這家咖啡廳位於捷運站附近的中心位置，每天吸引數百名通勤族。",
+      "translation": "這家咖啡廳位於捷運站附近的中心位置，每天吸引數百名通勤族。"
     },
     {
       "id": 13,
-      "target": "set up",
-      "sentence": "The staff worked early in the morning to ______ tasting booths near the supermarket entrance.",
+      "target": "meanwhile",
+      "sentence": "She prepared the salad in the kitchen; ______, her brother set the dining table.",
       "options": [
-        "set up",
-        "start off",
-        "be likely to",
-        "take advantage of"
+        "similarly",
+        "eventually",
+        "meanwhile",
+        "indoors"
       ],
-      "answerIndex": 0,
-      "hint": "片語「設置、建立、擺設」，不定詞 to 之後用原形。",
-      "explanation": "工作人員一大早就開始在超市入口附近「架設／設置（set up）」試吃攤位。",
-      "translation": "工作人員一大早就在超市入口附近架設試吃攤位。"
+      "answerIndex": 2,
+      "hint": "副詞「同時、在此期間」，用來連接兩個同時發生的動作。",
+      "explanation": "正解為「meanwhile」（副詞「同時、在此期間」，用來連接兩個同時發生的動作。）。整句翻譯：她在廚房準備沙拉；與此同時，她弟弟正在擺設餐桌。",
+      "translation": "她在廚房準備沙拉；與此同時，她弟弟正在擺設餐桌。"
     },
     {
       "id": 14,
-      "target": "start off",
-      "sentence": "Many stores ______ the shopping route with fresh flowers and colorful fruits to create a pleasant first impression.",
+      "target": "frequency",
+      "sentence": "The ______ of bus arrivals drops significantly after nine o'clock at night.",
       "options": [
-        "line up",
-        "start off",
-        "within reach",
-        "set up"
+        "neighborhood",
+        "kingdom",
+        "motel",
+        "frequency"
       ],
-      "answerIndex": 1,
-      "hint": "片語「以……開始、出發」，主詞為複數名詞 stores，用原形。",
-      "explanation": "許多店家以鮮花與色彩繽紛的水果「展開／開啟（start off）」購物路線，營造愉悅的第一印象。",
-      "translation": "許多店家在購物路線起點擺放鮮花與繽紛水果，營造愉悅的第一印象。"
+      "answerIndex": 3,
+      "hint": "名詞「頻率、次數」，the frequency of... 意為「……的頻率」。",
+      "explanation": "正解為「frequency」（名詞「頻率、次數」，the frequency of... 意為「……的頻率」。）。整句翻譯：晚上九點過後，公車到站的頻率會大幅下降。",
+      "translation": "晚上九點過後，公車到站的頻率會大幅下降。"
     },
     {
       "id": 15,
-      "target": "invitingly",
-      "sentence": "Rows of warm, golden croissants were arranged ______ behind the glass bakery counter.",
+      "target": "globe",
+      "sentence": "The teacher spun the ______ on her desk to show us where Iceland is located.",
       "options": [
-        "eventually",
-        "similarly",
-        "invitingly",
-        "clever"
+        "frequency",
+        "garage",
+        "globe",
+        "landmark"
       ],
       "answerIndex": 2,
-      "hint": "副詞「誘人地、吸引人地」，修飾動詞 were arranged。",
-      "explanation": "一排排溫熱金黃的可頌「誘人地（invitingly）」擺放在烘焙坊玻璃櫃檯後方。",
-      "translation": "一排排溫熱金黃的可頌誘人地擺放在烘焙坊玻璃櫃檯後方。"
+      "hint": "名詞「地球儀；世界」，spin the globe 意為「轉動地球儀」。",
+      "explanation": "正解為「globe」（名詞「地球儀；世界」，spin the globe 意為「轉動地球儀」。）。整句翻譯：老師轉動桌上的地球儀，指給我們看冰島的位置。",
+      "translation": "老師轉動桌上的地球儀，指給我們看冰島的位置。"
     },
     {
       "id": 16,
-      "target": "goodies",
-      "sentence": "The gift basket was packed with homemade cookies, chocolates, and other sweet ______.",
+      "target": "motel",
+      "sentence": "We pulled off the highway and checked into a roadside ______ for the night.",
       "options": [
-        "seating",
-        "cash register",
-        "goodies",
-        "customer"
+        "garage",
+        "hometown",
+        "motel",
+        "greenhouse"
       ],
       "answerIndex": 2,
-      "hint": "名詞「好吃的東西、糖果點心」，口語中常用複數 goodies。",
-      "explanation": "禮籃裡裝滿了手工餅乾、巧克力和其他甜蜜的「點心／好吃的東西（goodies）」。",
-      "translation": "禮籃裡裝滿了手工餅乾、巧克力和其他美味點心。"
+      "hint": "名詞「汽車旅館」，roadside motel 意為「路邊汽車旅館」。",
+      "explanation": "正解為「motel」（名詞「汽車旅館」，roadside motel 意為「路邊汽車旅館」。）。整句翻譯：我們開下高速公路，入住一家路邊汽車旅館過夜。",
+      "translation": "我們開下高速公路，入住一家路邊汽車旅館過夜。"
     },
     {
       "id": 17,
-      "sentence": "Supermarkets usually place the most expensive brands at ______ so shoppers notice them first.",
-      "target": "eye level",
+      "target": "hive",
+      "sentence": "Thousands of worker bees buzzed around the ______ collecting sweet nectar.",
       "options": [
-        "cash register",
-        "seating",
-        "beverage",
-        "eye level"
+        "homeland",
+        "landmark",
+        "hive",
+        "jail"
       ],
-      "answerIndex": 3,
-      "hint": "名詞片語「視線高度、與眼睛齊平的位置」，常搭配介系詞 at（at eye level）。",
-      "explanation": "超市通常把單價最高的品牌放在「視線高度（eye level）」，讓顧客最先注意到。",
-      "translation": "超市通常把最貴的品牌放在視線高度，讓顧客最先注意到。"
+      "answerIndex": 2,
+      "hint": "名詞「蜂巢、蜂箱」，around the hive 意為「在蜂巢周圍」。",
+      "explanation": "正解為「hive」（名詞「蜂巢、蜂箱」，around the hive 意為「在蜂巢周圍」。）。整句翻譯：成千上萬隻工蜂在蜂巢周圍嗡嗡飛舞，採集甜美的花蜜。",
+      "translation": "成千上萬隻工蜂在蜂巢周圍嗡嗡飛舞，採集甜美的花蜜。"
     },
     {
       "id": 18,
-      "target": "eye-catching",
-      "sentence": "The bright neon poster featured an ______ design that immediately drew shoppers toward the sale rack.",
+      "target": "locate",
+      "sentence": "Rescue teams used thermal cameras to ______ the missing hikers in the thick fog.",
       "options": [
-        "eye-catching",
-        "similar",
-        "visible",
-        "familiar"
+        "locate",
+        "collect",
+        "arrange",
+        "deliver"
       ],
       "answerIndex": 0,
-      "hint": "複合形容詞「引人注目的、吸睛的」，修飾名詞 design。",
-      "explanation": "明亮的霓虹海報採用「吸睛的（eye-catching）」設計，立刻把顧客吸引到特價架旁。",
-      "translation": "明亮的霓虹海報採用吸睛設計，立刻將顧客吸引到特價架旁。"
+      "hint": "及物動詞「找出……的位置、定位」，to 後接原形動詞。",
+      "explanation": "正解為「locate」（及物動詞「找出……的位置、定位」，to 後接原形動詞。）。整句翻譯：搜救隊利用熱像儀在濃霧中找出失蹤登山客的位置。",
+      "translation": "搜救隊利用熱像儀在濃霧中找出失蹤登山客的位置。"
     },
     {
       "id": 19,
-      "target": "cash register",
-      "sentence": "While waiting by the ______ to pay for her groceries, she picked up a travel-sized hand cream.",
+      "target": "headquarters",
+      "sentence": "The technology company recently moved its global ______ to Taipei.",
       "options": [
-        "goodies",
-        "cash register",
-        "eye level",
-        "seating"
+        "greenhouse",
+        "homeland",
+        "headquarters",
+        "harbor"
       ],
-      "answerIndex": 1,
-      "hint": "名詞片語「收銀機」，指結帳櫃檯的收銀機。",
-      "explanation": "在「收銀機（cash register）」旁等著付雜貨錢時，她順手拿了一條隨身尺寸的護手霜。",
-      "translation": "在收銀機旁排隊結帳時，她順手拿了一條隨身護手霜。"
+      "answerIndex": 2,
+      "hint": "名詞「總部」（單複數同形），global headquarters 意為「全球總部」。",
+      "explanation": "正解為「headquarters」（名詞「總部」（單複數同形），global headquarters 意為「全球總部」。）。整句翻譯：這家科技公司最近將其全球總部遷至台北。",
+      "translation": "這家科技公司最近將其全球總部遷至台北。"
     },
     {
       "id": 20,
-      "target": "seating",
-      "sentence": "Providing comfortable ______ near the fitting rooms encourages companions to relax while shoppers try on clothes.",
+      "target": "kindergarten",
+      "sentence": "My little sister just started ______ this September and already made many friends.",
       "options": [
-        "beverage",
-        "cash register",
-        "seating",
-        "goodies"
+        "generation",
+        "landmark",
+        "kindergarten",
+        "jail"
       ],
       "answerIndex": 2,
-      "hint": "不可數名詞「座位、座椅設施」，作 Providing 的受詞。",
-      "explanation": "在試衣間附近提供舒適的「座位（seating）」，能讓同行者在顧客試穿衣物時安心休息。",
-      "translation": "在試衣間附近提供舒適座位，能讓同行者在顧客試穿衣物時安心休息。"
+      "hint": "名詞「幼兒園」，start kindergarten 意為「開始上幼兒園」。",
+      "explanation": "正解為「kindergarten」（名詞「幼兒園」，start kindergarten 意為「開始上幼兒園」。）。整句翻譯：我妹妹今年九月剛開始上幼兒園，而且已經交到了很多朋友。",
+      "translation": "我妹妹今年九月剛開始上幼兒園，而且已經交到了很多朋友。"
     },
     {
       "id": 21,
-      "target": "beverage",
-      "sentence": "After walking around the mall all afternoon, he stopped at a café to order a cold ______.",
+      "target": "hometown",
+      "sentence": "She goes back to her ______ every Lunar New Year to celebrate with her grandparents.",
       "options": [
-        "customer",
-        "goodies",
-        "eye level",
-        "beverage"
+        "globe",
+        "hometown",
+        "frequency",
+        "jail"
       ],
-      "answerIndex": 3,
-      "hint": "名詞「飲料」，置於不定冠詞 a 與形容詞 cold 之後，用單數。",
-      "explanation": "在商場逛了一整個下午後，他停下來到咖啡館點了一杯冰「飲料（beverage）」。",
-      "translation": "在商場逛了一整個下午後，他走進咖啡館點了一杯冰飲料。"
+      "answerIndex": 1,
+      "hint": "名詞「家鄉、故鄉」，go back to one's hometown 意為「返鄉」。",
+      "explanation": "正解為「hometown」（名詞「家鄉、故鄉」，go back to one's hometown 意為「返鄉」。）。整句翻譯：她每年農曆新年都會回到家鄉，和祖父母一起慶祝。",
+      "translation": "她每年農曆新年都會回到家鄉，和祖父母一起慶祝。"
     }
   ]
 }

@@ -1,72 +1,72 @@
 {
   "slug": "quiz-04",
-  "title": "龍騰英語高一上學期第八課字彙練習，(Set 04)",
-  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 04)",
+  "title": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 04)",
+  "heading": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 04)",
   "subtitle": "英語字彙填充題練習",
   "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
   "questions": [
     {
       "id": 1,
-      "clue": "u________e",
-      "answer": "urge",
-      "sentenceBefore": "Seeing the bright red clearance sign, he felt a sudden ",
-      "sentenceAfter": " to buy a pair of sneakers he did not actually need.",
-      "hint": "名詞「衝動、強烈慾望」，受不定冠詞 a 與形容詞 sudden 修飾，常接不定詞 to V。",
-      "translation": "看到鮮紅的清倉標誌，他突然很想買一雙其實不需要的運動鞋。"
+      "clue": "j__l",
+      "answer": "jail",
+      "sentenceBefore": "The thief was sentenced to six months in ",
+      "sentenceAfter": " for stealing bicycles.",
+      "hint": "名詞「監獄」，in jail 意為「在坐牢、在監獄裡」。",
+      "translation": "這名小偷因偷竊腳踏車被判處六個月監禁。"
     },
     {
       "id": 2,
-      "clue": "s___t o_f",
-      "answer": "start off",
-      "sentenceBefore": "Many stores ",
-      "sentenceAfter": " the shopping route with fresh flowers and colorful fruits to create a pleasant first impression.",
-      "hint": "片語「以……開始、出發」，主詞為複數名詞 stores，用原形。",
-      "translation": "許多店家在購物路線起點擺放鮮花與繽紛水果，營造愉悅的第一印象。"
+      "clue": "k__________n",
+      "answer": "kindergarten",
+      "sentenceBefore": "My little sister just started ",
+      "sentenceAfter": " this September and already made many friends.",
+      "hint": "名詞「幼兒園」，start kindergarten 意為「開始上幼兒園」。",
+      "translation": "我妹妹今年九月剛開始上幼兒園，而且已經交到了很多朋友。"
     },
     {
       "id": 3,
-      "clue": "e________l",
-      "answer": "eventual",
-      "sentenceBefore": "Careful store design guides shoppers along a planned path toward their ",
-      "sentenceAfter": " purchase at the counter.",
-      "hint": "形容詞「最終的、結果的」，修飾後方名詞 purchase。",
-      "translation": "細心的店面設計會沿著規劃路線引導顧客，最終在櫃檯完成消費。"
+      "clue": "k_____m",
+      "answer": "kingdom",
+      "sentenceBefore": "The ancient ",
+      "sentenceAfter": " was famous for its magnificent castles and skilled archers.",
+      "hint": "名詞「王國」，ancient kingdom 意為「古老的王國」。",
+      "translation": "這個古老的王國以其宏偉的城堡和技術精湛的弓箭手而聞名。"
     },
     {
       "id": 4,
-      "clue": "c__h r______r",
-      "answer": "cash register",
-      "sentenceBefore": "While waiting by the ",
-      "sentenceAfter": " to pay for her groceries, she picked up a travel-sized hand cream.",
-      "hint": "名詞片語「收銀機」，指結帳櫃檯的收銀機。",
-      "translation": "在收銀機旁排隊結帳時，她順手拿了一條隨身護手霜。"
+      "clue": "l________y",
+      "answer": "laboratory",
+      "sentenceBefore": "Scientists conducted several experiments in the ",
+      "sentenceAfter": " to test the new vaccine.",
+      "hint": "名詞「實驗室」，in the laboratory 意為「在實驗室裡」。",
+      "translation": "科學家在實驗室裡進行了數項實驗，以測試這款新疫苗。"
     },
     {
       "id": 5,
-      "clue": "o________r",
-      "answer": "offer",
-      "sentenceBefore": "The supermarket is running a special weekend ",
-      "sentenceAfter": " where shoppers get a second box of cereal for half price.",
-      "hint": "名詞「特價優惠、提議」，special offer 意為「特惠活動」。",
-      "translation": "超市正推出週末特惠，顧客購買第二盒穀片可享半價。"
+      "clue": "l______k",
+      "answer": "landmark",
+      "sentenceBefore": "Taipei 101 is the most recognizable ",
+      "sentenceAfter": " in the city skyline.",
+      "hint": "名詞「地標」，recognizable landmark 意為「具辨識度的地標」。",
+      "translation": "台北 101 是這座城市天際線中最具辨識度的地標。"
     },
     {
       "id": 6,
-      "clue": "t________p",
-      "answer": "trap",
-      "sentenceBefore": "Falling into the ",
-      "sentenceAfter": " of buying items just because they are marked '50% off' can quickly drain your wallet.",
-      "hint": "名詞「陷阱、圈套」，fall into the trap of... 意為「掉入……的陷阱」。",
-      "translation": "只因標示「五折」就買單，掉入這種陷阱很快就會讓荷包見底。"
+      "clue": "l____y",
+      "answer": "lately",
+      "sentenceBefore": "Have you been sleeping well ",
+      "sentenceAfter": "? You look a bit tired this morning.",
+      "hint": "副詞「最近、近來」，常與現在完成式或現在完成進行式連用。",
+      "translation": "你最近睡得好嗎？你今天早上看起來有點累。"
     },
     {
       "id": 7,
-      "clue": "p________t",
-      "answer": "profit",
-      "sentenceBefore": "After subtracting rent and ingredient costs, the bakery made a modest ",
-      "sentenceAfter": " in its first month.",
-      "hint": "名詞「利潤、收益」，make a profit 意為「賺取利潤」。",
-      "translation": "扣除租金與食材成本後，這家麵包店首月賺得了微薄的利潤。"
+      "clue": "l______e",
+      "answer": "lifetime",
+      "sentenceBefore": "Visiting the Northern Lights in Iceland was a once-in-a-",
+      "sentenceAfter": " experience for her.",
+      "hint": "名詞「一生、終生」，once-in-a-lifetime 意為「一生一次的」。",
+      "translation": "去冰島看極光對她來說是一生一次的難得體驗。"
     }
   ]
 }

@@ -1,72 +1,72 @@
 {
   "slug": "quiz-06",
-  "title": "龍騰英語高一上學期第八課字彙練習，(Set 06)",
-  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 06)",
+  "title": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 06)",
+  "heading": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 06)",
   "subtitle": "英語字彙填充題練習",
   "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
   "questions": [
     {
       "id": 1,
-      "clue": "w____n r___h",
-      "answer": "within reach",
-      "sentenceBefore": "Convenience stores place small, inexpensive items ",
-      "sentenceAfter": " of customers standing in the checkout line.",
-      "hint": "片語「伸手可及之處、在……範圍內」，常搭配介系詞 of（within reach of...）。",
-      "translation": "便利商店會把小巧平價的商品放在排隊結帳顧客伸手可及之處。"
+      "clue": "m_____y",
+      "answer": "monthly",
+      "sentenceBefore": "Subscribers pay a ",
+      "sentenceAfter": " fee to access all the premium articles on the website.",
+      "hint": "形容詞「每月的」，monthly fee 意為「月費」。",
+      "translation": "訂閱者只需支付月費，就能閱讀該網站上的所有付費文章。"
     },
     {
       "id": 2,
-      "clue": "l__e u_p",
-      "answer": "line up",
-      "sentenceBefore": "During lunch hour, office workers ",
-      "sentenceAfter": " in front of the food truck to order sandwiches and iced tea.",
-      "hint": "片語「排隊、成排排列」，主詞為複數名詞 workers，用原形。",
-      "translation": "午餐時間，上班族在餐車前排隊點三明治與冰茶。"
+      "clue": "m___l",
+      "answer": "motel",
+      "sentenceBefore": "We pulled off the highway and checked into a roadside ",
+      "sentenceAfter": " for the night.",
+      "hint": "名詞「汽車旅館」，roadside motel 意為「路邊汽車旅館」。",
+      "translation": "我們開下高速公路，入住一家路邊汽車旅館過夜。"
     },
     {
       "id": 3,
-      "clue": "s_t u_p",
-      "answer": "set up",
-      "sentenceBefore": "The staff worked early in the morning to ",
-      "sentenceAfter": " tasting booths near the supermarket entrance.",
-      "hint": "片語「設置、建立、擺設」，不定詞 to 之後用原形。",
-      "translation": "工作人員一大早就在超市入口附近架設試吃攤位。"
+      "clue": "n____e",
+      "answer": "native",
+      "sentenceBefore": "The koala is a marsupial ",
+      "sentenceAfter": " to Australia and feeds mainly on eucalyptus leaves.",
+      "hint": "形容詞「原產於……的、本土的」，be native to 意為「原產於……」。",
+      "translation": "無尾熊是原產於澳洲的有袋類動物，主要以尤加利葉為食。"
     },
     {
       "id": 4,
-      "clue": "i________y",
-      "answer": "invitingly",
-      "sentenceBefore": "Rows of warm, golden croissants were arranged ",
-      "sentenceAfter": " behind the glass bakery counter.",
-      "hint": "副詞「誘人地、吸引人地」，修飾動詞 were arranged。",
-      "translation": "一排排溫熱金黃的可頌誘人地擺放在烘焙坊玻璃櫃檯後方。"
+      "clue": "n____e",
+      "answer": "native",
+      "sentenceBefore": "As a ",
+      "sentenceAfter": " of Tainan, she knows all the best local street food spots.",
+      "hint": "名詞「當地人、本地人」，a native of... 意為「……的當地人」。",
+      "translation": "身為台南在地人，她知道所有最棒的在地街頭美食攤位。"
     },
     {
       "id": 5,
-      "clue": "a________m",
-      "answer": "aim",
-      "sentenceBefore": "The new loyalty program ",
-      "sentenceAfter": " to reward repeat buyers with points that can be redeemed for free drinks.",
-      "hint": "及物動詞「旨在、打算」，主詞為單數名詞 program，常用句型 aim to V。（注意第三人稱單數變化 aims）",
-      "translation": "新的會員計畫旨在提供點數回饋回頭客，可用來兌換免費飲品。"
+      "clue": "n__________d",
+      "answer": "neighborhood",
+      "sentenceBefore": "Everyone in this quiet ",
+      "sentenceAfter": " greets each other warmly during morning walks.",
+      "hint": "名詞「社區、鄰近地區」，quiet neighborhood 意為「安靜的社區」。",
+      "translation": "這個安靜社區裡的每個人，在早晨散步時都會親切地互相打招呼。"
     },
     {
       "id": 6,
-      "clue": "c________r",
-      "answer": "clever",
-      "sentenceBefore": "Using warm lighting to make fresh produce look more appealing is a ",
-      "sentenceAfter": " retail technique.",
-      "hint": "形容詞「巧妙的、聰明的」，修飾後方名詞片語 retail technique。",
-      "translation": "用溫暖燈光讓生鮮蔬果看起來更誘人，是一項巧妙的零售技巧。"
+      "clue": "n______s",
+      "answer": "nowadays",
+      "sentenceBefore": "Most people use mobile payment apps instead of carrying cash ",
+      "sentenceAfter": ".",
+      "hint": "副詞「現今、如今」，通常用於描述現代的普遍現象。",
+      "translation": "現今大多數人會使用行動支付應用程式，而不是隨身攜帶現金。"
     },
     {
       "id": 7,
-      "clue": "v________e",
-      "answer": "visible",
-      "sentenceBefore": "The bright yellow price tags were clearly ",
-      "sentenceAfter": " from the entrance of the convenience store.",
-      "hint": "形容詞「看得見的、明顯的」，置於 be 動詞 were 之後作主詞補語。",
-      "translation": "亮黃色的價格標籤從便利商店入口就清楚可見。"
+      "clue": "n_____y",
+      "answer": "nursery",
+      "sentenceBefore": "We bought three potted ferns from the local plant ",
+      "sentenceAfter": " to decorate our balcony.",
+      "hint": "名詞「苗圃、托兒所」，plant nursery 意為「植物苗圃、花市」。",
+      "translation": "我們從當地的植物苗圃買了三盆蕨類盆栽來裝飾陽台。"
     }
   ]
 }

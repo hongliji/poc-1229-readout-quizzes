@@ -1,72 +1,72 @@
 {
   "slug": "quiz-02",
-  "title": "龍騰英語高一上學期第八課字彙練習，(Set 02)",
-  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 02)",
+  "title": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 02)",
+  "heading": "英文字彙字識+, Level 3&4, 4-2字彙練習，(Set 02)",
   "subtitle": "英語字彙填充題練習",
   "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
   "questions": [
     {
       "id": 1,
-      "clue": "f________r",
-      "answer": "familiar",
-      "sentenceBefore": "Walking into the neighborhood bakery felt comforting because the warm smell of freshly baked bread was so ",
-      "sentenceAfter": " to her.",
-      "hint": "形容詞「熟悉的」，常搭配介系詞 to 或 with（be familiar to/with...）。",
-      "translation": "走進社區麵包店讓她感到安心，因為剛出爐麵包的溫暖香氣對她來說十分熟悉。"
+      "clue": "g___e",
+      "answer": "globe",
+      "sentenceBefore": "The teacher spun the ",
+      "sentenceAfter": " on her desk to show us where Iceland is located.",
+      "hint": "名詞「地球儀；世界」，spin the globe 意為「轉動地球儀」。",
+      "translation": "老師轉動桌上的地球儀，指給我們看冰島的位置。"
     },
     {
       "id": 2,
-      "clue": "p________e",
-      "answer": "purchase",
-      "sentenceBefore": "Please keep your receipt in case you need to return or exchange your ",
-      "sentenceAfter": " within seven days.",
-      "hint": "名詞「購買物、採購」，受所有格 your 修飾，作 return or exchange 的受詞。",
-      "translation": "請保留收據，以備七天內退換所購商品之用。"
+      "clue": "g________e",
+      "answer": "greenhouse",
+      "sentenceBefore": "In winter, farmers grow tomatoes and strawberries inside a heated ",
+      "sentenceAfter": ".",
+      "hint": "名詞「溫室」，inside a heated greenhouse 意為「在有暖氣的溫室內」。",
+      "translation": "冬天時，農夫會在有暖氣的溫室裡種植番茄和草莓。"
     },
     {
       "id": 3,
-      "clue": "p________t",
-      "answer": "profit",
-      "sentenceBefore": "Small local shops can ",
-      "sentenceAfter": " from using social media to announce daily specials to nearby residents.",
-      "hint": "動詞「獲益、得利」，常搭配介系詞 from（profit from...）。",
-      "translation": "在地小店可以透過社群媒體向附近居民公告每日特惠，藉此獲益。"
+      "clue": "h_____y",
+      "answer": "hallway",
+      "sentenceBefore": "Students are not allowed to run in the ",
+      "sentenceAfter": " between classes for safety reasons.",
+      "hint": "名詞「走廊、通道」，in the hallway 意為「在走廊上」。",
+      "translation": "為了安全起見，學生在下課時間不得在走廊上奔跑。"
     },
     {
       "id": 4,
-      "clue": "g________s",
-      "answer": "goodies",
-      "sentenceBefore": "The gift basket was packed with homemade cookies, chocolates, and other sweet ",
-      "sentenceAfter": ".",
-      "hint": "名詞「好吃的東西、糖果點心」，口語中常用複數 goodies。",
-      "translation": "禮籃裡裝滿了手工餅乾、巧克力和其他美味點心。"
+      "clue": "h____r",
+      "answer": "harbor",
+      "sentenceBefore": "Dozens of fishing boats returned to the ",
+      "sentenceAfter": " before the typhoon hit the coast.",
+      "hint": "名詞「港口、海港」，return to the harbor 意為「返回港口」。",
+      "translation": "在颱風侵襲海岸前，數十艘漁船返回了港口。"
     },
     {
       "id": 5,
-      "clue": "s________y",
-      "answer": "similarity",
-      "sentenceBefore": "There is a striking ",
-      "sentenceAfter": " between the layout of modern supermarkets and the design of popular shopping apps.",
-      "hint": "名詞「相似之處、類似性」，置於不定冠詞 a 與形容詞 striking 之後。",
-      "translation": "現代超市的動線配置與熱門購物 App 的設計有著驚人的相似之處。"
+      "clue": "h__________s",
+      "answer": "headquarters",
+      "sentenceBefore": "The technology company recently moved its global ",
+      "sentenceAfter": " to Taipei.",
+      "hint": "名詞「總部」（單複數同形），global headquarters 意為「全球總部」。",
+      "translation": "這家科技公司最近將其全球總部遷至台北。"
     },
     {
       "id": 6,
-      "clue": "p________e",
-      "answer": "profitable",
-      "sentenceBefore": "Selling freshly brewed coffee alongside pastries proved to be a highly ",
-      "sentenceAfter": " business model for the café.",
-      "hint": "形容詞「有利潤的、賺錢的」，修飾後方名詞片語 business model。",
-      "translation": "將現煮咖啡搭配糕點銷售，證明是這家咖啡館非常賺錢的商業模式。"
+      "clue": "h__e",
+      "answer": "hive",
+      "sentenceBefore": "Thousands of worker bees buzzed around the ",
+      "sentenceAfter": " collecting sweet nectar.",
+      "hint": "名詞「蜂巢、蜂箱」，around the hive 意為「在蜂巢周圍」。",
+      "translation": "成千上萬隻工蜂在蜂巢周圍嗡嗡飛舞，採集甜美的花蜜。"
     },
     {
       "id": 7,
-      "clue": "e__________g",
-      "answer": "eye-catching",
-      "sentenceBefore": "The bright neon poster featured an ",
-      "sentenceAfter": " design that immediately drew shoppers toward the sale rack.",
-      "hint": "複合形容詞「引人注目的、吸睛的」，修飾名詞 design。",
-      "translation": "明亮的霓虹海報採用吸睛設計，立刻將顧客吸引到特價架旁。"
+      "clue": "h______d",
+      "answer": "homeland",
+      "sentenceBefore": "After living abroad for twenty years, he finally returned to his ",
+      "sentenceAfter": ".",
+      "hint": "名詞「祖國、家園」，return to one's homeland 意為「回到祖國」。",
+      "translation": "在國外生活二十年後，他終於回到了自己的祖國。"
     }
   ]
 }
