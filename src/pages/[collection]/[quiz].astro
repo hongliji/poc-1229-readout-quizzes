@@ -1,0 +1,94 @@
+---
+import FillinQuizApp from '../../components/FillinQuizApp.astro';
+import SingleChoiceQuizApp from '../../components/SingleChoiceQuizApp.astro';
+import {
+  getAdjacentFillinQuizzes,
+  getAdjacentSingleChoiceQuizzes,
+  loadAllCollections,
+  type AdjacentQuizLink,
+  type FillinNavLink,
+  type FillinQuizData,
+  type SingleChoiceQuizData,
+} from '../../lib/collections';
+
+type FillinPageProps = {
+  type: 'fillin';
+  collectionSlug: string;
+  quiz: FillinQuizData;
+  prevQuiz: FillinNavLink | null;
+  nextQuiz: FillinNavLink | null;
+};
+
+type SingleChoicePageProps = {
+  type: 'single-choice';
+  collectionSlug: string;
+  quiz: SingleChoiceQuizData;
+  prevQuiz: AdjacentQuizLink | null;
+  nextQuiz: AdjacentQuizLink | null;
+};
+
+type Props = FillinPageProps | SingleChoicePageProps;
+
+export function getStaticPaths() {
+  const collections = loadAllCollections();
+  const paths: Array<{
+    params: { collection: string; quiz: string };
+    props: Props;
+  }> = [];
+
+  for (const collection of collections) {
+    if (collection.type === 'fillin') {
+      collection.quizzes.forEach((quiz, idx) => {
+        const { prevQuiz, nextQuiz } = getAdjacentFillinQuizzes(collection, idx);
+        paths.push({
+          params: { collection: collection.slug, quiz: quiz.slug },
+          props: {
+            type: 'fillin',
+            collectionSlug: collection.slug,
+            quiz,
+            prevQuiz,
+            nextQuiz,
+          },
+        });
+      });
+    } else {
+      collection.quizzes.forEach((quiz, idx) => {
+        const { prevQuiz, nextQuiz } = getAdjacentSingleChoiceQuizzes(
+          collection,
+          idx
+        );
+        paths.push({
+          params: { collection: collection.slug, quiz: quiz.slug },
+          props: {
+            type: 'single-choice',
+            collectionSlug: collection.slug,
+            quiz,
+            prevQuiz,
+            nextQuiz,
+          },
+        });
+      });
+    }
+  }
+
+  return paths;
+}
+
+const props = Astro.props;
+---
+
+{props.type === 'fillin' ? (
+  <FillinQuizApp
+    quiz={props.quiz}
+    collectionSlug={props.collectionSlug}
+    prevQuiz={props.prevQuiz}
+    nextQuiz={props.nextQuiz}
+  />
+) : (
+  <SingleChoiceQuizApp
+    quiz={props.quiz}
+    collectionSlug={props.collectionSlug}
+    prevQuiz={props.prevQuiz}
+    nextQuiz={props.nextQuiz}
+  />
+)}

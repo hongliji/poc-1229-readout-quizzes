@@ -1,0 +1,126 @@
+name: Build, Verify, and Deploy Quizzes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Configure GitHub Pages
+        id: pages
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v5
+
+      - name: Build Astro site
+        env:
+          ASTRO_SITE_URL: ${{ steps.pages.outputs.origin }}
+          ASTRO_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
+
+      - name: Verify all quiz collections and generated HTML output
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+
+          test -s "dist/index.html"
+
+          collection_count=0
+          quiz_count=0
+
+          for collection_dir in src/data/*/; do
+            collection=$(basename "$collection_dir")
+            quiz_files=()
+            for json_file in "${collection_dir}"*.json; do
+              base_name=$(basename "$json_file")
+              if [ "$base_name" = "collection.json" ]; then
+                continue
+              fi
+              quiz_files+=("$json_file")
+            done
+
+            if [ "${#quiz_files[@]}" -eq 0 ]; then
+              continue
+            fi
+
+            collection_count=$((collection_count + 1))
+            collection_html="dist/${collection}/index.html"
+            if [ ! -s "$collection_html" ]; then
+              echo "Missing or empty collection hub HTML: $collection_html" >&2
+              exit 1
+            fi
+
+            for data_file in "${quiz_files[@]}"; do
+              slug=$(basename "$data_file" .json)
+              html_file="dist/${collection}/${slug}/index.html"
+              if [ ! -s "$html_file" ]; then
+                echo "Missing or empty quiz HTML: $html_file" >&2
+                exit 1
+              fi
+              quiz_count=$((quiz_count + 1))
+            done
+          done
+
+          if [ "$collection_count" -eq 0 ] || [ "$quiz_count" -eq 0 ]; then
+            echo "No quiz collections or quiz files found under src/data/" >&2
+            exit 1
+          fi
+
+          echo "Verified home page, ${collection_count} collection(s), and ${quiz_count} quiz page(s)."
+
+      - name: Upload dist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: astro-dist
+          path: dist/
+          if-no-files-found: error
+
+      - name: Upload GitHub Pages artifact
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'dist'
+
+  deploy:
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch'
+    needs: build-and-verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

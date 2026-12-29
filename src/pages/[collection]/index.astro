@@ -1,0 +1,28 @@
+---
+import FillinCollectionHub from '../../components/FillinCollectionHub.astro';
+import SingleChoiceCollectionHub from '../../components/SingleChoiceCollectionHub.astro';
+import {
+  loadAllCollections,
+  type QuizCollection,
+} from '../../lib/collections';
+
+export function getStaticPaths() {
+  const collections = loadAllCollections();
+  return collections.map((collection) => ({
+    params: { collection: collection.slug },
+    props: { collection },
+  }));
+}
+
+interface Props {
+  collection: QuizCollection;
+}
+
+const { collection } = Astro.props;
+---
+
+{collection.type === 'fillin' ? (
+  <FillinCollectionHub collection={collection} />
+) : (
+  <SingleChoiceCollectionHub collection={collection} />
+)}

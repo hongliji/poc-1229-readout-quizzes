@@ -1,0 +1,287 @@
+---
+import HubLayout from '../layouts/HubLayout.astro';
+import {
+  getCollectionHref,
+  loadAllCollections,
+} from '../lib/collections';
+
+const collections = loadAllCollections();
+const totalCollections = collections.length;
+const totalQuizzes = collections.reduce((sum, col) => sum + col.quizzes.length, 0);
+const totalQuestions = collections.reduce((sum, col) => sum + col.totalQuestions, 0);
+
+const hasFillin = collections.some((col) => col.type === 'fillin');
+const hasSingleChoice = collections.some((col) => col.type === 'single-choice');
+const showTypeFilter = hasFillin && hasSingleChoice;
+---
+
+<HubLayout
+  title="英語字彙朗讀測驗平台 — 測驗集合總覽"
+  heading="英語字彙朗讀測驗平台"
+  subtitle="整合填充題與單選題練習集合，支援完整例句語音朗讀與中文翻譯"
+  footerText="多作答、多練習，善用語音朗讀與翻譯功能，加深課文單字與句型印象。"
+  description="英語字彙互動練習集合總覽，包含填充題與單選題測驗，支援例句朗讀動畫與中文翻譯。"
+  iconClass="fa-solid fa-book-open-reader"
+>
+  <div slot="header-extra" class="flex flex-wrap items-center gap-2.5">
+    <span class="inline-flex items-center gap-1.5 bg-indigo-700/60 border border-indigo-500/30 px-3 py-1.5 rounded-xl text-xs font-semibold text-indigo-50">
+      <i class="fa-solid fa-folder-open text-amber-300"></i>
+      {totalCollections} 個測驗集合
+    </span>
+    <span class="inline-flex items-center gap-1.5 bg-indigo-700/60 border border-indigo-500/30 px-3 py-1.5 rounded-xl text-xs font-semibold text-indigo-50">
+      <i class="fa-solid fa-list-check text-emerald-300"></i>
+      {totalQuizzes} 回測驗 · {totalQuestions} 題
+    </span>
+  </div>
+
+  <!-- Student Guidance Banner -->
+  <section
+    aria-label="練習引導"
+    class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 mb-8"
+  >
+    <h2 class="font-bold text-slate-900 text-lg flex items-center gap-2">
+      <i class="fa-solid fa-compass text-indigo-500"></i>
+      如何開始練習？
+    </h2>
+    <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+      請從下方選擇一個測驗集合進入練習。每個集合都包含多回測驗，每道題目皆內建
+      <strong class="text-slate-800">Read out 語音朗讀</strong>、同步單字高亮動畫與
+      <strong class="text-slate-800">中文翻譯</strong>。
+    </p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mt-4">
+      <div class="rounded-xl bg-indigo-50/70 border border-indigo-100 p-3.5 flex items-start gap-3">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-600 text-white shrink-0">
+          <i class="fa-solid fa-pen-to-square"></i>
+        </span>
+        <div>
+          <h3 class="text-sm font-bold text-indigo-950">填充題集合 (Fill-in)</h3>
+          <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+            依首尾字母提示拼寫完整單字與時態，強化拼字與語境運用能力。
+          </p>
+        </div>
+      </div>
+      <div class="rounded-xl bg-sky-50/80 border border-sky-100 p-3.5 flex items-start gap-3">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-600 text-white shrink-0">
+          <i class="fa-solid fa-circle-check"></i>
+        </span>
+        <div>
+          <h3 class="text-sm font-bold text-blue-950">單選題集合 (Single Choice)</h3>
+          <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+            即時核對選項、查看詞性提示與中文詳解，並可篩選錯題集中複習。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Toolbar -->
+  <section aria-label="測驗集合列表">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+      <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+        <i class="fa-solid fa-layer-group text-indigo-500"></i>
+        測驗集合一覽
+      </h2>
+      <div class="relative w-full sm:w-72">
+        <i class="fa-solid fa-magnifying-glass text-slate-400 text-xs absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+        <input
+          type="search"
+          id="collectionSearchInput"
+          placeholder="搜尋集合名稱、課次或題型..."
+          aria-label="搜尋集合名稱、課次或題型"
+          class="w-full pl-9 pr-3.5 py-2 text-sm bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition"
+        />
+      </div>
+    </div>
+
+    {showTypeFilter && (
+      <div
+        class="flex flex-wrap items-center gap-2 mb-5"
+        id="collectionFilterBar"
+        role="group"
+        aria-label="依題型篩選集合"
+      >
+        <button
+          type="button"
+          data-filter="all"
+          class="collection-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer bg-indigo-600 border-indigo-600 text-white"
+        >
+          全部集合 ({totalCollections})
+        </button>
+        <button
+          type="button"
+          data-filter="fillin"
+          class="collection-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer bg-white border-slate-300 text-slate-700 hover:border-indigo-400 hover:text-indigo-600"
+        >
+          填充題 Fill-in ({collections.filter((c) => c.type === 'fillin').length})
+        </button>
+        <button
+          type="button"
+          data-filter="single-choice"
+          class="collection-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer bg-white border-slate-300 text-slate-700 hover:border-blue-400 hover:text-blue-600"
+        >
+          單選題 Single Choice ({collections.filter((c) => c.type === 'single-choice').length})
+        </button>
+      </div>
+    )}
+
+    <!-- Collection Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="collectionGrid">
+      {
+        collections.map((collection) => {
+          const isFillin = collection.type === 'fillin';
+          const href = getCollectionHref(collection.slug);
+          const searchIndex = [
+            collection.slug,
+            collection.type,
+            collection.typeLabel,
+            collection.typeBadgeEn,
+            collection.title,
+            collection.subtitle,
+            collection.description,
+            collection.category || '',
+          ]
+            .join(' ')
+            .toLowerCase();
+
+          return (
+            <a
+              href={href}
+              data-type={collection.type}
+              data-search={searchIndex}
+              class:list={[
+                'collection-card group flex flex-col justify-between bg-white rounded-2xl p-6 shadow-sm border border-slate-200 transition hover:shadow-md',
+                isFillin ? 'hover:border-indigo-400' : 'hover:border-blue-400',
+              ]}
+            >
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span
+                      class:list={[
+                        'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold',
+                        isFillin
+                          ? 'bg-indigo-50 text-indigo-700'
+                          : 'bg-blue-50 text-blue-700',
+                      ]}
+                    >
+                      <i
+                        class={
+                          isFillin
+                            ? 'fa-solid fa-pen-to-square'
+                            : 'fa-solid fa-circle-check'
+                        }
+                      ></i>
+                      {collection.typeLabel} · {collection.typeBadgeEn}
+                    </span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-mono font-medium">
+                      {collection.slug}
+                    </span>
+                  </div>
+                  <span class="text-xs font-semibold text-slate-500">
+                    {collection.quizzes.length} 回 · {collection.totalQuestions} 題
+                  </span>
+                </div>
+
+                <h3
+                  class:list={[
+                    'text-lg font-bold text-slate-900 transition',
+                    isFillin
+                      ? 'group-hover:text-indigo-600'
+                      : 'group-hover:text-blue-600',
+                  ]}
+                >
+                  {collection.title}
+                </h3>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                  {collection.description}
+                </p>
+              </div>
+
+              <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs">
+                <span class="text-slate-500 font-medium">
+                  {collection.setRangeLabel}
+                </span>
+                <span
+                  class:list={[
+                    'inline-flex items-center gap-1.5 font-semibold',
+                    isFillin ? 'text-indigo-600' : 'text-blue-600',
+                  ]}
+                >
+                  <span>進入集合練習</span>
+                  <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                </span>
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+
+    <div
+      id="collectionEmptyState"
+      class="hidden mt-4 bg-white border border-dashed border-slate-300 rounded-2xl p-8 text-center text-sm text-slate-500"
+    >
+      找不到符合條件的測驗集合，請試試其他關鍵字或切換篩選條件。
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const searchInput = document.getElementById('collectionSearchInput');
+      const filterBar = document.getElementById('collectionFilterBar');
+      const cards = Array.from(document.querySelectorAll('.collection-card'));
+      const emptyState = document.getElementById('collectionEmptyState');
+
+      let activeType = 'all';
+
+      function updateFilterButtons(activeBtn) {
+        if (!filterBar) return;
+        filterBar.querySelectorAll('.collection-filter-btn').forEach((btn) => {
+          const isActive = btn === activeBtn;
+          btn.classList.toggle('bg-indigo-600', isActive);
+          btn.classList.toggle('border-indigo-600', isActive);
+          btn.classList.toggle('text-white', isActive);
+          btn.classList.toggle('bg-white', !isActive);
+          btn.classList.toggle('border-slate-300', !isActive);
+          btn.classList.toggle('text-slate-700', !isActive);
+        });
+      }
+
+      function applyFilters() {
+        const keyword = (searchInput?.value || '').trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const cardType = card.dataset.type || '';
+          const searchText = card.dataset.search || '';
+          const matchesType = activeType === 'all' || cardType === activeType;
+          const matchesKeyword = !keyword || searchText.includes(keyword);
+          const visible = matchesType && matchesKeyword;
+
+          card.classList.toggle('hidden', !visible);
+          card.classList.toggle('flex', visible);
+          card.style.display = visible ? '' : 'none';
+          if (visible) visibleCount++;
+        });
+
+        if (emptyState) {
+          emptyState.classList.toggle('hidden', visibleCount > 0);
+        }
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+
+      if (filterBar) {
+        filterBar.addEventListener('click', (e) => {
+          const btn = e.target.closest('.collection-filter-btn');
+          if (!btn) return;
+          activeType = btn.dataset.filter || 'all';
+          updateFilterButtons(btn);
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+</HubLayout>
